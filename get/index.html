@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Get Math Wolf</title>
-  <meta name="description" content="Get Math Wolf, the number puzzle game, for iPhone, iPad and Android.">
+  <meta name="description" content="Play Math Wolf, the number puzzle game, in your browser, or get it for iPhone, iPad and Android.">
   <meta name="referrer" content="no-referrer">
   <script>
-    // A phone goes straight to its own store. Nothing is stored and nothing is sent anywhere else.
+    // A phone goes straight to its own store; a computer sees the browser game first. Nothing is stored and nothing is sent anywhere else.
     (function () {
       var ua = navigator.userAgent || "";
       var apple = "https://apps.apple.com/app/id6827875357";
@@ -23,6 +23,8 @@
     p { margin: .4rem 0 1.4rem; }
     .stores { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
     .store { display: inline-block; min-width: 13rem; padding: 14px 22px; border-radius: 14px; background: #175d55; color: #fffaf0; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+    .play { display: inline-block; min-width: 13rem; margin-bottom: 1.1rem; padding: 16px 26px; border-radius: 14px; background: #e0a526; color: #172b2c; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+    .play small { display: block; font-weight: 500; font-size: .85rem; }
     .store small { display: block; font-weight: 400; font-size: .8rem; opacity: .85; }
     .he { margin-top: 2.2rem; }
     footer { margin-top: 2.5rem; font-size: .9rem; }
@@ -33,11 +35,12 @@
   <main>
     <h1>Math Wolf</h1>
     <p>A number puzzle game with a new daily puzzle every day.</p>
+    <a class="play" href="https://play-mathwolf.vercel.app/"><small>No download, no sign-up</small>Play in your browser</a>
     <div class="stores">
       <a class="store" href="https://apps.apple.com/app/id6827875357"><small>iPhone and iPad</small>App Store</a>
       <a class="store" href="https://play.google.com/store/apps/details?id=com.wolfacademy.lanemath"><small>Android</small>Google Play</a>
     </div>
-    <p class="he" lang="he" dir="rtl">זאב המתמטיקה: משחק חידות מספרים, עם חידה יומית חדשה בכל יום.</p>
+    <p class="he" lang="he" dir="rtl">זאב המתמטיקה: משחק חידות מספרים, עם חידה יומית חדשה בכל יום. אפשר לשחק בדפדפן בלי להוריד כלום, או להוריד לטלפון.</p>
   </main>
   <footer><a href="/">Wolf Academy</a> · <a href="/the-math-wolf/privacy.html">Privacy policy</a></footer>
 </body>
