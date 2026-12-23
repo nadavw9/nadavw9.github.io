@@ -7,14 +7,17 @@
   <meta name="description" content="Play Math Wolf, the number puzzle game, in your browser, or get it for iPhone, iPad and Android.">
   <meta name="referrer" content="no-referrer">
   <script>
-    // A phone goes straight to its own store; a computer sees the browser game first. Nothing is stored and nothing is sent anywhere else.
+    // A phone opens today's puzzle in the browser game, which has its own link to the app. A phone whose browser is too
+    // old for the game goes to its store, and a computer sees this page. Nothing is stored and nothing is sent anywhere else.
     (function () {
       var ua = navigator.userAgent || "";
       var apple = "https://apps.apple.com/app/id6827875357";
       var google = "https://play.google.com/store/apps/details?id=com.wolfacademy.lanemath";
       var ipad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
-      if (/iPhone|iPad|iPod/.test(ua) || ipad) location.replace(apple);
-      else if (/Android/.test(ua)) location.replace(google);
+      var store = /iPhone|iPad|iPod/.test(ua) || ipad ? apple : /Android/.test(ua) ? google : "";
+      if (!store) return;
+      var modern = !!(window.CSS && CSS.supports && CSS.supports("height", "100dvh"));
+      location.replace(modern ? "https://play-mathwolf.vercel.app/daily" : store);
     })();
   </script>
   <style>
